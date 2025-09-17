@@ -8,6 +8,7 @@ services:
     volumes:
       - ./val:/app/val
       - ./log_config.json:/app/log_config.json
+      - ./weights:/app/weights
     environment:
       LOG_FORMAT: "JSON"
       LOG_LEVEL: "INFO"
