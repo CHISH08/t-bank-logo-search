@@ -1,0 +1,7 @@
+SUPPORTED_FORMATS = ["jpeg", "png", "bmp", "webp"]
+MAX_FILE_SIZE_MB = 10
+TIMEOUT_SEC = 10
+MODEL_CHECKPOINT = "weights/best.pt"
+DEVICE="cuda"
+CONF_THRESHOLD = 0.40
+IOU_THRESHOLD  = 0.50

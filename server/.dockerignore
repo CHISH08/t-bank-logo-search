@@ -1,0 +1,37 @@
+# Общие системные файлы
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.DS_Store
+
+# Виртуальные окружения
+.env
+.venv/
+env/
+venv/
+
+# Логи
+*.log
+
+# Jupyter ноутбуки checkpoint'ы
+.ipynb_checkpoints/
+
+# Кеши и служебные директории
+*.cache/
+.cache/
+tmp/
+logs/
+
+# DVC служебные файлы
+.dvc/
+.dvcignore
+
+# Git служебные файлы
+.git/
+.gitignore
+
+# Валидация
+validation_output/
+val/

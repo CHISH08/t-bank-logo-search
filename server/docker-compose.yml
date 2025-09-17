@@ -1,0 +1,14 @@
+services:
+  tbank-detector:
+    build: .
+    container_name: tbank-logo-detector
+    # restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./val:/app/val
+      - ./log_config.json:/app/log_config.json
+    environment:
+      LOG_FORMAT: "JSON"
+      LOG_LEVEL: "INFO"
+    runtime: nvidia

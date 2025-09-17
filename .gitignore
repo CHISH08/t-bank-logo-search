@@ -1,0 +1,70 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+log_output/
+*.jsonl
+
+# Data
+data/*
+!data/data.yaml
+!data/augmentations.yaml
+data_full/
+
+# Validation results
+val_output/
+
+# Runs / checkpoints
+runs/
+checkpoints/
+weights/
+*.pt
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Docker
+*.pid
+*.tar
+*.bak
+*.tmp
+
+# Cache
+.cache/
+*.pickle
+*.pkl
+*.npy
+*.npz
+
+# Compiled source
+*.o
+*.pyc
+*.pyo
+*.pyd
+
+# Testing
+.coverage
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
